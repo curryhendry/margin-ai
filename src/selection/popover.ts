@@ -109,7 +109,12 @@ export class SelectionPopover {
     });
     send.addEventListener("click", () => void this.send());
     this.inputEl.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && !e.shiftKey) {
+      if (
+        e.key === "Enter" &&
+        !e.shiftKey &&
+        !e.isComposing &&
+        e.keyCode !== 229
+      ) {
         e.preventDefault();
         void this.send();
       }

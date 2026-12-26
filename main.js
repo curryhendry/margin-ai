@@ -1581,7 +1581,7 @@ var ChatView = class extends import_obsidian9.ItemView {
     });
     sendBtn.addEventListener("click", () => void this.send());
     this.inputEl.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && !e.shiftKey) {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
         e.preventDefault();
         void this.send();
       }
@@ -1892,7 +1892,7 @@ var _SelectionPopover = class _SelectionPopover {
     });
     send.addEventListener("click", () => void this.send());
     this.inputEl.addEventListener("keydown", (e) => {
-      if (e.key === "Enter" && !e.shiftKey) {
+      if (e.key === "Enter" && !e.shiftKey && !e.isComposing && e.keyCode !== 229) {
         e.preventDefault();
         void this.send();
       }

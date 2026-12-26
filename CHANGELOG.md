@@ -1,3 +1,6 @@
+## .undefined.NaN - 2026-12-26
+- 🐛 修复：中文输入法组合态按回车（上屏字母）误触发发送——Chat 与悬浮窗输入框的回车判断增加 isComposing / keyCode 229 检查，组合态回车只上屏不发送
+
 ## 0.1.050 - 2026-10-15
 
 - 🆕 GLM 支持：新增智谱 GLM 供应商（glm-5.2 / glm-5.1 等，OpenAI 兼容 /chat/completions 流式，base URL `https://open.bigmodel.cn/api/paas/v4`），设置页供应商按钮新增 GLM；连接测试走统一 LLMProvider.getModelMeta 并回填限额
