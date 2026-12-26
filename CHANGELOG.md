@@ -1,5 +1,11 @@
+## 0.1.053 - 2026-12-26
+- 🔧 部署规范对齐：deploy.sh 升级为笔记《Obsidian插件Deploy.sh.md》统一规范版——release 模式自动创建 GitHub Release（gh release create，附件 + notes 自动上传，幂等补传）、预检禁止 force push、社区商店必需文件检查、版本解析失败即终止
+- 🔧 versions.json 自动登记：release 模式自动写入新版本映射（配合 0.1.052 的补齐，根治更新检查缺依据）
+
 ## 0.1.052 - 2026-12-26
-- 🔧 规范修复：versions.json 补齐全部正式版本映射（此前停在 0.1.000，Obsidian 更新检查缺失依据）；deploy.sh release 模式此后自动登记 versions.json，并在 CHANGELOG 首行解析失败时直接终止
+- 🔧 规范修复：versions.json 补齐全部正式版本映射（此前停在 0.1.000，Obsidian 更新检查缺失依据）
+
+## 0.1.051 - 2026-12-26
 - 🐛 修复：中文输入法组合态按回车（上屏字母）误触发发送——Chat 与悬浮窗输入框的回车判断增加 isComposing / keyCode 229 检查，组合态回车只上屏不发送
 
 ## 0.1.050 - 2026-10-15
